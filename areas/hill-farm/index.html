@@ -37,6 +37,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -74,11 +88,13 @@
 <main id="main-content">
 <section class="pagehead has-hero"><img alt="" class="hero-bg" decoding="async" fetchpriority="high" height="760" src="/img/hero-service.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/areas/">Service Area</a><span class="sep">/</span><span>Hill Farm</span></nav><h1>Plumber in Hill Farm, Hilliard, OH</h1><p class="lede">Hill Farm is one of Hilliard's newest subdivisions, still being built out. New homes fail in different ways than old ones, so this page is about coverage questions, first year calls and what is known about the neighborhood.</p><div class="hero-ctas"><a class="btn btn-light" href="tel:16146561470">Call (614) 656-1470</a></div></div></section>
 <section class="sec"><div class="wrap"><div class="stack narrow">
-<section class="panel-card">
+<section class="panel-card" data-dispatch-accept>
 <p>A new house is not trouble free, and a new neighborhood has a different set of plumbing questions than an old one. The pipes in a new house are not old, so the useful questions are who is responsible for what, what usually shows up in the first few years and when the plumbing needs a professional rather than a builder's call.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
 </section>
-<section class="local-card localnote">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<section class="local-card localnote" data-dispatch-edge="start" data-dispatch-receive>
+
 <h2>What the city and local reporting say about Hill Farm</h2><p>The City of Hilliard says phase one of Hill Farm has 229 single family lots on 204 acres, was approved by Hilliard City Council in 2021 and was under construction when the city published its notice. Hill Farm II would add about 300 single family lots on 265 acres, with 186 acres of open space, near Elliott, Scioto Darby and Langton roads.</p><p>Local reporting says City Council voted 5 to 2 on March 24, 2025 to rezone the Hill Farm II land. On April 14, 2025 council barred any extension of Jeffrelyn Drive into the new development. The city also says construction cannot proceed until Hilliard receives sewer connections from Columbus. The builder named in local reporting is M/I Homes.</p></section>
 <section class="panel-card"><h2>What this means for a plumbing call</h2>
 <p>Because phase one was approved only a few years ago, many Hill Farm homes may still be under a builder coverage. Coverage terms vary by builder and by component, and we do not know the terms of yours. Read the coverage before you pay for repairs, and ask whether a repair by an outside plumber changes your coverage. That is a general point about new homes, not a statement about any specific builder.</p>

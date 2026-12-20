@@ -37,6 +37,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -74,11 +88,13 @@
 <main id="main-content">
 <section class="pagehead has-hero"><img alt="" class="hero-bg" decoding="async" fetchpriority="high" height="760" src="/img/hero-service.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/areas/">Service Area</a><span class="sep">/</span><span>Old Hilliard</span></nav><h1>Plumber in Old Hilliard, Hilliard, OH</h1><p class="lede">Old Hilliard is the city's historic core, with its own street grid and mostly one and two story single family homes. Here is what the city's plan says about it, and what that does and does not tell you about your plumbing.</p><div class="hero-ctas"><a class="btn btn-light" href="tel:16146561470">Call (614) 656-1470</a></div></div></section>
 <section class="sec"><div class="wrap"><div class="stack narrow">
-<section class="panel-card">
+<section class="panel-card" data-dispatch-accept>
 <p>If you own a house or a building in Old Hilliard, you probably have heard that the pipes in an old neighborhood must be bad. That is not something anyone can know from a street name. This page sticks to what the city has published, says plainly what is not known and then covers what a plumber can actually check at your address.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
 </section>
-<section class="local-card localnote">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<section class="local-card localnote" data-dispatch-edge="start" data-dispatch-receive>
+
 <h2>What the city says about Old Hilliard</h2><p>The City of Hilliard's Old Hilliard Community Plan describes the area as the historic downtown, with the original street grid and the Franklin County Fairgrounds beside it. The streets it names include Main Street, Cemetery Road, Columbia Street, Norwich Street, Wayne Street and Scioto Darby Road.</p><p>The plan says existing residential areas are mostly one and two story single family homes, and it asks for the historic residential character along Norwich Street between Columbia Street and Cemetery Road to be kept. Zoning includes an Old Hilliard Residential District and an Old Hilliard Mixed Use district. The plan does not draw a hard boundary, so this page uses the name the way the plan does.</p></section>
 <section class="panel-card"><h2>Why the mix of uses matters for plumbing</h2>
 <p>A house in this part of town can sit a few doors from a shop, a restaurant or a newer apartment building. The plan mentions Landmark Lofts on Cemetery Road as a recent mixed use residential project. That mix means a drain that serves one family in one block can sit close to a business with grease and heavy fixture use in the next.</p>

@@ -37,6 +37,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -74,11 +88,13 @@
 <main id="main-content">
 <section class="pagehead has-hero"><img alt="" class="hero-bg" decoding="async" fetchpriority="high" height="760" src="/img/hero-service.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/areas/">Service Area</a><span class="sep">/</span><span>Hoffman Farms</span></nav><h1>Plumber in Hoffman Farms, Hilliard, OH</h1><p class="lede">Hoffman Farms is a Hilliard subdivision off Scioto Darby Road, next to the new Hill Farm II land. This page covers what is documented about it and how to work out your own home's plumbing age.</p><div class="hero-ctas"><a class="btn btn-light" href="tel:16146561470">Call (614) 656-1470</a></div></div></section>
 <section class="sec"><div class="wrap"><div class="stack narrow">
-<section class="panel-card">
+<section class="panel-card" data-dispatch-accept>
 <p>Most of what makes a house a plumbing risk is its age, its water and how it has been used, not its subdivision name. For Hoffman Farms, the age is the part we cannot verify, so the most useful thing this page can do is show you how to find out for your own house.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
 </section>
-<section class="local-card localnote">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<section class="local-card localnote" data-dispatch-edge="start" data-dispatch-receive>
+
 <h2>What is documented about Hoffman Farms</h2><p>The City of Hilliard's comprehensive plan names the Hoffman Farms subdivision when it recommends safer crossings of Scioto Darby Road to reach the municipal park. The Hilliard City Schools attendance list places the Estates at Hoffman Farms along Scioto Darby Road between Cosgray Road and Leppert Road.</p><p>Local reporting from 2025 says the Hill Farm II land touches the Estates at Hoffman Farms along Elliott Road, and calls Jeffrelyn Drive a stub street in Hoffman Farms. On April 14, 2025 Hilliard City Council barred any extension of Jeffrelyn Drive into Hill Farm II.</p></section>
 <section class="panel-card"><h2>Find your own home's plumbing age</h2>
 <p>The city's comprehensive plan, using Census survey data, says nearly 60 percent of Hilliard's housing units were built since 1990. That is a citywide figure, not a Hoffman Farms figure. For your house, the Franklin County Auditor's property record lists the year built. Once you have it, you can estimate where your plumbing sits in its life.</p>

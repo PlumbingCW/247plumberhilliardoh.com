@@ -40,6 +40,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -78,11 +92,13 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <section class="pagehead has-hero"><img alt="Technician running a sewer inspection camera from a basement" class="hero-bg" decoding="async" fetchpriority="high" height="760" src="/img/photos/sewer-inspection.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/plumbing-services/">Plumbing Services</a><span class="sep">/</span><span>Sewer Camera Inspection</span></nav><span class="badge">24/7 Emergency Line Open</span><h1>Sewer Camera Inspection in Hilliard, OH</h1>
 <p class="service-hero-intake">When you call, tell us why you need the sewer checked and whether any drains are backing up.</p><p class="lede">A sewer camera shows what is actually in the line, whether that is roots, a crack, a belly or nothing at all.</p><div class="hero-ctas"><a class="btn btn-light" href="tel:16146561470">Call (614) 656-1470</a></div></div></section>
 <section class="sec"><div class="wrap twocol"><article><div class="stack">
-<section class="panel-card">
+<section class="panel-card" data-dispatch-accept>
 <p>A sewer camera inspection is a planned diagnostic visit, not an emergency repair. A camera on a flexible cable travels through the cleanout, records video and shows the exact location of any defect. It is the best way to learn the condition of a line without digging. Call the line to schedule, and a dispatcher will book the earliest appointment that fits.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need to see what is inside the line?</strong><p class="body-dispatch-text">Say whether this is a repeat backup or a check before buying or repairing the property.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
 </section>
-<section class="panel-card">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need to see what is inside the line?</strong><p class="body-dispatch-text">Say whether this is a repeat backup or a check before buying or repairing the property.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<section class="panel-card" data-dispatch-edge="start" data-dispatch-receive>
+
 <h2>When a camera inspection makes sense</h2>
 <ul class="icon-list"><li><span aria-hidden="true" class="ico">✓</span><span>You are buying a house and want the building drain checked first</span></li><li><span aria-hidden="true" class="ico">✓</span><span>A drain has clogged more than once in a year</span></li><li><span aria-hidden="true" class="ico">✓</span><span>Several fixtures back up at once</span></li><li><span aria-hidden="true" class="ico">✓</span><span>You see wet or sunken spots in the yard over the line</span></li><li><span aria-hidden="true" class="ico">✓</span><span>You want to confirm a repair or a cleaning worked</span></li></ul>
 </section>

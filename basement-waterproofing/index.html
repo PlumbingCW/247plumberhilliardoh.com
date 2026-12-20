@@ -40,6 +40,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -78,11 +92,13 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <section class="pagehead has-hero"><img alt="Worker laying a drain pipe along a basement wall" class="hero-bg" decoding="async" fetchpriority="high" height="760" src="/img/photos/basement-waterproofing.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/plumbing-services/">Plumbing Services</a><span class="sep">/</span><span>Basement Waterproofing</span></nav><span class="badge">24/7 Emergency Line Open</span><h1>Basement Waterproofing in Hilliard, OH</h1>
 <p class="service-hero-intake">When you call, tell us where the basement gets wet and whether it happens during rain or at other times.</p><p class="lede">Basement water has more than one source. We help you find which one you have before anyone digs or seals.</p><div class="hero-ctas"><a class="btn btn-light" href="tel:16146561470">Call (614) 656-1470</a></div></div></section>
 <section class="sec"><div class="wrap twocol"><article><div class="stack">
-<section class="panel-card">
+<section class="panel-card" data-dispatch-accept>
 <p>Basement water is a planning problem as much as a repair. The same damp patch can come from a failed sump pump, a clogged downspout, a crack in a wall or a sewer backup, and each has a different fix. Call the line to schedule an assessment, and a dispatcher will book the earliest appointment that fits. For active flooding, call the 24/7 line and read the <a href="/sump-pump/">sump pump repair</a> page while you wait.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
 </section>
-<section class="panel-card">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<section class="panel-card" data-dispatch-edge="start" data-dispatch-receive>
+
 <h2>Where basement water comes from</h2>
 </section>
 <section class="panel-card"><div class="table-wrap"><table><caption>Sources of basement water and the clue for each</caption><thead><tr><th>Source</th><th>Clue</th><th>Typical response</th></tr></thead><tbody><tr><td>Roof and grading</td><td>Water after rain along one wall</td><td>Extend downspouts, correct slope</td></tr><tr><td>High groundwater</td><td>Seepage at the wall and floor joint</td><td>Interior drain tile and a sump</td></tr><tr><td>Failed sump pump</td><td>Pit full, pump quiet</td><td>Repair or replace the pump</td></tr><tr><td>Sewer backup</td><td>Water from a floor drain, smell</td><td>Clear the main line, consider a backflow preventer</td></tr><tr><td>Plumbing leak</td><td>Damp spot unrelated to rain</td><td><a href="/leak-detection/">Leak detection</a></td></tr></tbody></table></div><figure data-editorial-image="waterproof-hero" style="margin:1.5rem 0"><img src="/assets/images/editorial/waterproof-hero-b2c94c6c4d.webp" width="960" height="540" alt="Water pools on a concrete floor alongside an exposed basement wall." loading="lazy" decoding="async" style="display:block;width:100%;max-width:48rem;height:auto;border-radius:0.75rem"></figure>

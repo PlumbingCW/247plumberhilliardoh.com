@@ -37,6 +37,20 @@
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -74,11 +88,13 @@
 <main id="main-content">
 <section class="pagehead has-hero"><img alt="" class="hero-bg" decoding="async" fetchpriority="high" height="760" src="/img/hero-service.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><a href="/">Home</a><span class="sep">/</span><a href="/areas/">Service Area</a><span class="sep">/</span><span>Dublin</span></nav><span class="badge badge-alt">24/7 Emergency Line Open</span><h1>Emergency Plumber Dublin OH Near Hilliard</h1><p class="lede">Dublin shares a border with Hilliard, and our dispatch line takes Dublin calls around the clock. Tell the dispatcher your street and what is wrong.</p><div aria-label="ZIP codes served" class="zips"><span class="zip-chip">43016</span><span class="zip-chip">43017</span></div><div class="hero-ctas"><a class="btn btn-light" href="tel:16146561470">Call (614) 656-1470</a></div></div></section>
 <section class="sec"><div class="wrap twocol"><article><div class="stack">
-<section class="panel-card">
+<section class="panel-card" data-dispatch-accept>
 <p>A burst pipe or a sewage backup in Dublin does not wait for business hours. Our emergency dispatch is available around the clock for addresses in both Dublin ZIP codes, 43016 and 43017. Close the main water valve, keep clear of wet outlets and call. The dispatcher will tell you what to do while the crew is on the way.</p>
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-dispatch-tighten data-dispatch-attach><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
 </section>
-<section class="panel-card">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<section class="panel-card" data-dispatch-edge="start" data-dispatch-receive>
+
 <h2>Housing first: what Dublin's age mix means for your plumbing</h2>
 <p>Dublin began as a settlement along the Scioto River around 1803, and John Sells platted the village in 1810. Many original buildings in Historic Dublin are on the National Register of Historic Places. For most residents, that history matters less than what came after. The city says Dublin changed in the 1970s from a rural village into a suburban business center, helped by the Muirfield Village Golf Club and residential community, and it became a city in August 1987.</p>
 <p>In practice, much of Dublin's housing is newer than Hilliard's older core. Homes from the 1980s through the 2000s now have water heaters near the end of their life, supply fittings that have aged and sump pumps that have run through many storms. Some homes built in the late 1970s through the mid-1990s may contain polybutylene supply pipe, which has a record of failing at fittings, so a leak call in that age range deserves a pipe-material check.</p>
