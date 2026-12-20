@@ -31,6 +31,15 @@
 <style id="service-hero-intake-layout">
 p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -72,7 +81,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <section class="panel-card">
 <p>Basement water is a planning problem as much as a repair. The same damp patch can come from a failed sump pump, a clogged downspout, a crack in a wall or a sewer backup, and each has a different fix. Call the line to schedule an assessment, and a dispatcher will book the earliest appointment that fits. For active flooding, call the 24/7 line and read the <a href="/sump-pump/">sump pump repair</a> page while you wait.</p>
 </section>
-<section class="panel-card"><h2>Where basement water comes from</h2>
+<section class="panel-card">
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Seeing water around the basement?</strong><p class="body-dispatch-text">Tell us where it shows up and whether it happens after rain or when fixtures run.</p></div><a class="body-dispatch-call" href="tel:16146561470">Call (614) 656-1470</a></section>
+<h2>Where basement water comes from</h2>
 </section>
 <section class="panel-card"><div class="table-wrap"><table><caption>Sources of basement water and the clue for each</caption><thead><tr><th>Source</th><th>Clue</th><th>Typical response</th></tr></thead><tbody><tr><td>Roof and grading</td><td>Water after rain along one wall</td><td>Extend downspouts, correct slope</td></tr><tr><td>High groundwater</td><td>Seepage at the wall and floor joint</td><td>Interior drain tile and a sump</td></tr><tr><td>Failed sump pump</td><td>Pit full, pump quiet</td><td>Repair or replace the pump</td></tr><tr><td>Sewer backup</td><td>Water from a floor drain, smell</td><td>Clear the main line, consider a backflow preventer</td></tr><tr><td>Plumbing leak</td><td>Damp spot unrelated to rain</td><td><a href="/leak-detection/">Leak detection</a></td></tr></tbody></table></div><figure data-editorial-image="waterproof-hero" style="margin:1.5rem 0"><img src="/assets/images/editorial/waterproof-hero-b2c94c6c4d.webp" width="960" height="540" alt="Water pools on a concrete floor alongside an exposed basement wall." loading="lazy" decoding="async" style="display:block;width:100%;max-width:48rem;height:auto;border-radius:0.75rem"></figure>
 </section>
